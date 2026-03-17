@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "789237583086",
+    "project_id": "meeting-connectio",
+    "storage_bucket": "meeting-connectio.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:789237583086:android:8c9859582b700e8cf337ff",
+        "android_client_info": {
+          "package_name": "com.connectio.meetings"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBK5HivKGOSLjsClL88K_rPRQnn-jFdxqM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
